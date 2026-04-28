@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+asyncpg
+alembic
+pydantic
+pydantic-settings
+python-dotenv
+psycopg2-binary
+bcrypt
+PyJWT
+httpx
+email-validator
+redis
